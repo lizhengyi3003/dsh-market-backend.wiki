@@ -1,3 +1,5 @@
 - [首页](Home)
 - [架构与规范](Architecture)
 - [运行与验证](Operations)
+- [审查记录](Audit)
+- [静态分析复核](Static-Analysis)
